@@ -15,7 +15,7 @@ Summary:        Brotli and Zstandard dynamic modules for nginx.org mainline
 License:        BSD-2-Clause
 URL:            https://nginx.org
 
-Source0:        https://nginx.org/packages/mainline/rhel/10/SRPMS/nginx-%{ngx_ver}-%{ngx_rel}.el10.ngx.src.rpm
+Source0:        https://nginx.org/packages/mainline/centos/10/SRPMS/nginx-%{ngx_ver}-%{ngx_rel}.el10.ngx.src.rpm
 Source1:        https://github.com/google/ngx_brotli/archive/%{brotli_commit}/%{brotli_dir}.tar.gz
 Source2:        https://github.com/tokers/zstd-nginx-module/archive/%{zstd_commit}/%{zstd_dir}.tar.gz
 
